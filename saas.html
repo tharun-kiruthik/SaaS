@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Modern SaaS Homepage</title>
+
+  <style>
+    /* ---------- RESET ---------- */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Segoe UI", sans-serif;
+    }
+
+    body {
+      background: #f9fafb;
+      color: #111827;
+      line-height: 1.6;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    /* ---------- COMMON ---------- */
+    .container {
+      max-width: 1200px;
+      margin: auto;
+      padding: 0 20px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 12px 22px;
+      border-radius: 10px;
+      font-weight: 600;
+    }
+
+    .btn-primary {
+      background: #4f46e5;
+      color: #fff;
+    }
+
+    .btn-primary:hover {
+      background: #4338ca;
+    }
+
+    .btn-outline {
+      border: 1px solid #d1d5db;
+      color: #111827;
+    }
+
+    /* ---------- NAVBAR ---------- */
+    header {
+      background: #ffffff;
+      border-bottom: 1px solid #e5e7eb;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .navbar {
+      height: 70px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .logo {
+      font-size: 24px;
+      font-weight: 800;
+      color: #4f46e5;
+    }
+
+    .nav-links a {
+      margin-left: 25px;
+      font-weight: 500;
+    }
+
+    /* ---------- HERO ---------- */
+    .hero {
+      padding: 100px 0;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 60px;
+      align-items: center;
+    }
+
+    .hero h1 {
+      font-size: 48px;
+      font-weight: 800;
+    }
+
+    .hero h1 span {
+      color: #4f46e5;
+    }
+
+    .hero p {
+      margin: 20px 0;
+      font-size: 18px;
+      color: #4b5563;
+    }
+
+    .hero-buttons a {
+      margin-right: 15px;
+    }
+
+    .hero-image {
+      height: 280px;
+      border-radius: 20px;
+      background: linear-gradient(135deg, #e0e7ff, #c7d2fe);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: bold;
+      color: #3730a3;
+    }
+
+    /* ---------- SOCIAL PROOF ---------- */
+    .social {
+      background: #ffffff;
+      padding: 60px 0;
+      text-align: center;
+    }
+
+    .logos span {
+      margin: 0 20px;
+      font-weight: 600;
+      color: #9ca3af;
+    }
+
+    /* ---------- FEATURES ---------- */
+    .features {
+      padding: 100px 0;
+    }
+
+    .features h2 {
+      text-align: center;
+      font-size: 36px;
+      margin-bottom: 60px;
+    }
+
+    .feature-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 30px;
+    }
+
+    .feature-card {
+      background: #ffffff;
+      padding: 30px;
+      border-radius: 20px;
+      box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+    }
+
+    .feature-card h3 {
+      margin-bottom: 10px;
+    }
+
+    /* ---------- HOW IT WORKS ---------- */
+    .steps {
+      background: #4f46e5;
+      color: #ffffff;
+      padding: 100px 0;
+    }
+
+    .step-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 30px;
+      text-align: center;
+    }
+
+    .step {
+      background: #6366f1;
+      padding: 40px;
+      border-radius: 20px;
+    }
+
+    .step span {
+      font-size: 40px;
+      font-weight: bold;
+    }
+
+    /* ---------- TESTIMONIALS ---------- */
+    .testimonials {
+      padding: 100px 0;
+    }
+
+    .testimonial-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 30px;
+    }
+
+    .testimonial {
+      background: #ffffff;
+      padding: 30px;
+      border-radius: 20px;
+      box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+    }
+
+    /* ---------- CTA ---------- */
+    .cta {
+      background: #111827;
+      color: #ffffff;
+      padding: 100px 0;
+      text-align: center;
+    }
+
+    .cta p {
+      color: #9ca3af;
+      margin: 15px 0 30px;
+    }
+
+    /* ---------- FOOTER ---------- */
+    footer {
+      background: #000000;
+      color: #9ca3af;
+      padding: 30px 0;
+    }
+
+    .footer {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+    }
+
+    /* ---------- RESPONSIVE ---------- */
+    @media (max-width: 768px) {
+      .hero h1 {
+        font-size: 36px;
+      }
+      .nav-links {
+        display: none;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header>
+    <div class="container navbar">
+      <div class="logo">SaaSify</div>
+      <nav class="nav-links">
+        <a href="#features">Features</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#" class="btn btn-primary">Get Started</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="container hero">
+    <div>
+      <h1>Manage your business <span>smarter</span></h1>
+      <p>
+        Automate workflows, track performance, and scale faster with one
+        powerful SaaS platform.
+      </p>
+      <div class="hero-buttons">
+        <a href="#" class="btn btn-primary">Start Free Trial</a>
+        <a href="#" class="btn btn-outline">Book Demo</a>
+      </div>
+    </div>
+    <div class="hero-image">Dashboard Preview</div>
+  </section>
+
+  <!-- SOCIAL PROOF -->
+  <section class="social">
+    <p>Trusted by 5,000+ teams worldwide</p>
+    <div class="logos">
+      <span>Google</span>
+      <span>Amazon</span>
+      <span>Microsoft</span>
+      <span>StartupX</span>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section id="features" class="container features">
+    <h2>Powerful Features</h2>
+    <div class="feature-grid">
+      <div class="feature-card"><h3>⚡ Automation</h3><p>Save time with smart workflows.</p></div>
+      <div class="feature-card"><h3>📊 Analytics</h3><p>Real-time business insights.</p></div>
+      <div class="feature-card"><h3>🔒 Security</h3><p>Enterprise-grade protection.</p></div>
+      <div class="feature-card"><h3>🔁 Integrations</h3><p>Connect your favorite tools.</p></div>
+      <div class="feature-card"><h3>👥 Collaboration</h3><p>Work better as a team.</p></div>
+      <div class="feature-card"><h3>☁ Cloud Based</h3><p>Access from anywhere.</p></div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section class="steps">
+    <div class="container">
+      <h2 style="text-align:center; margin-bottom:60px;">How It Works</h2>
+      <div class="step-grid">
+        <div class="step"><span>1</span><p>Sign Up</p></div>
+        <div class="step"><span>2</span><p>Connect Tools</p></div>
+        <div class="step"><span>3</span><p>Automate & Grow</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="container testimonials">
+    <h2 style="text-align:center; margin-bottom:60px;">What Our Users Say</h2>
+    <div class="testimonial-grid">
+      <div class="testimonial">“This SaaS boosted our productivity by 40%.”<br><b>– Customer</b></div>
+      <div class="testimonial">“Simple, clean, and very effective.”<br><b>– Founder</b></div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="pricing" class="cta">
+    <h2>Start your free trial today</h2>
+    <p>No credit card required</p>
+    <a href="#" class="btn btn-primary">Get Started</a>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container footer">
+      <p>© 2026 SaaSify. All rights reserved.</p>
+      <div>
+        <a href="#">Privacy</a> | <a href="#">Terms</a> | <a href="#">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
